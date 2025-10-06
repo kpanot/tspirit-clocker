@@ -1,0 +1,18 @@
+{
+  "name": "tspirit-clocker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "clock-in": "npx playwright test src/clock.spec.ts --project=chromium -g 'clock in'",
+    "clock-out": "npx playwright test src/clock.spec.ts --project=chromium -g 'clock out'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@playwright/test": "^1.55.1",
+    "@types/node": "^24.6.2",
+    "dotenv": "^17.2.3"
+  }
+}
